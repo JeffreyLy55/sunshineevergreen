@@ -54,7 +54,7 @@ nav {
   text-decoration: none;
 }
 
-.nav-logo svg { width: 34px; height: 34px; }
+.nav-logo img { width: 34px; height: 34px; flex: 0 0 34px; }
 
 .nav-logo-text {
   font-family: 'Playfair Display', serif;
@@ -70,7 +70,7 @@ nav {
   font-weight: 400;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: #594565;
   font-family: 'DM Sans', sans-serif;
 }
 
