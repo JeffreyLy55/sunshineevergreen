@@ -549,3 +549,13 @@ footer {
   font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 500; background: var(--taro-primary); color: var(--white);
   padding: 0.75rem 2.5rem; border-radius: 3px;
 }
+
+
+/* Footer contact links remain usable without JavaScript. */
+.footer-contact-row { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.6rem; max-width: 100%; }
+.footer-contact-row a { text-decoration: underline; text-underline-offset: 0.18em; overflow-wrap: anywhere; }
+.footer-contact-copy { border: 1px solid rgba(255,255,255,0.5); border-radius: 4px; background: transparent; color: #fff; cursor: pointer; font: inherit; font-size: 0.75rem; line-height: 1; padding: 0 0.45rem; min-height: 28px; min-width: 46px; }
+.footer-contact-copy:hover { background: rgba(255,255,255,0.12); }
+.footer-contact-copy:focus-visible, .footer-contact-row a:focus-visible { outline: 2px solid #f6bd47; outline-offset: 3px; }
+.footer-contact-status { font-size: 0.8rem; color: #fff; }
+.footer-contact-status:empty { position: absolute; }
