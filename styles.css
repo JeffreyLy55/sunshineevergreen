@@ -8,8 +8,8 @@
 /* ── Variables ── */
 :root {
   /* Sunshine Produce leaf palette */
-  --taro-primary: #234536; /* Deep leaf green */
-  --taro-dark:    #172E25; /* Dark leaf green */
+  --taro-primary: #1D3D30; /* Deep leaf green */
+  --taro-dark:    #142B22; /* Dark leaf green */
   --taro-light:   #426650; /* Leaf accent */
   --earth:        #7d5c4b; /* Earthy brown */
   --cream:        #F9F6F0; /* Clean light cream */
@@ -219,7 +219,7 @@ nav {
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(23,46,37,0.96) 0%, rgba(23,46,37,0.84) 56%, rgba(23,46,37,0.34) 100%);
+  background: linear-gradient(90deg, rgba(20,43,34,0.96) 0%, rgba(20,43,34,0.84) 56%, rgba(20,43,34,0.34) 100%);
   z-index: 2;
 }
 
@@ -473,7 +473,7 @@ footer {
   nav { padding: 1rem 1.5rem; }
   .nav-links { display: none; }
   .hero-content { padding: 2rem 1.5rem; }
-  .hero-overlay { background: linear-gradient(135deg, rgba(23,46,37,0.94) 0%, rgba(23,46,37,0.78) 100%); }
+  .hero-overlay { background: linear-gradient(135deg, rgba(20,43,34,0.94) 0%, rgba(20,43,34,0.78) 100%); }
   .process-section, .values-b2b, .cta-banner, footer { padding: 4rem 1.5rem; }
   .process-header { margin-bottom: 2rem; }
   .process-interactive { display: block; }
