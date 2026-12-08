@@ -7,18 +7,18 @@
 
 /* ── Variables ── */
 :root {
-  /* New Bold Taro Palette */
-  --taro-primary: #3C2A4D; /* Deep Taro Aubergine */
-  --taro-dark:    #24192E; /* Darkest purple */
-  --taro-light:   #61457A; /* Highlight purple */
+  /* Sunshine Produce leaf palette */
+  --taro-primary: #234536; /* Deep leaf green */
+  --taro-dark:    #172E25; /* Dark leaf green */
+  --taro-light:   #426650; /* Leaf accent */
   --earth:        #7d5c4b; /* Earthy brown */
   --cream:        #F9F6F0; /* Clean light cream */
   --cream2:       #ECE8DD;
   --white:        #ffffff;
   --gold:         #d4a017;
   --gold-lt:      #f0c040;
-  --text:         #1a151b; /* Near black for text */
-  --muted:        #6b636e; /* Muted grey-purple text */
+  --text:         #1B2420; /* Near black for text */
+  --muted:        #58645D; /* Muted green-gray text */
   --green-dark:   #2d4a2d; /* Keep some heritage green */
 }
 
@@ -70,7 +70,7 @@ nav {
   font-weight: 400;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #594565;
+  color: #426650;
   font-family: 'DM Sans', sans-serif;
 }
 
@@ -136,6 +136,8 @@ nav {
   border: none;
 }
 .btn-primary:hover { background: var(--taro-dark); transform: translateY(-2px); }
+.hero-cta-group .btn-primary { background: var(--gold-lt); color: var(--taro-dark); font-weight: 600; }
+.hero-cta-group .btn-primary:hover { background: var(--cream); }
 
 .btn-secondary {
   background: transparent;
@@ -217,7 +219,7 @@ nav {
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(36,25,46,0.95) 0%, rgba(60,42,77,0.8) 100%);
+  background: linear-gradient(90deg, rgba(23,46,37,0.96) 0%, rgba(23,46,37,0.84) 56%, rgba(23,46,37,0.34) 100%);
   z-index: 2;
 }
 
@@ -471,6 +473,7 @@ footer {
   nav { padding: 1rem 1.5rem; }
   .nav-links { display: none; }
   .hero-content { padding: 2rem 1.5rem; }
+  .hero-overlay { background: linear-gradient(135deg, rgba(23,46,37,0.94) 0%, rgba(23,46,37,0.78) 100%); }
   .process-section, .values-b2b, .cta-banner, footer { padding: 4rem 1.5rem; }
   .process-header { margin-bottom: 2rem; }
   .process-interactive { display: block; }
