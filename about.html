@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@300;400;500&display=swap" media="print" onload="this.media='all'"/>
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@300;400;500&display=swap"/></noscript>
-  <link rel="stylesheet" href="styles.css?v=leaf-green-20261208" />
+  <link rel="stylesheet" href="styles.css?v=wholesale-20261208" />
   <style>
     /* STATS BAR */
     .stats-bar { display: flex; justify-content: center; background: var(--text); position: relative; z-index: 2; }
@@ -108,7 +108,7 @@
 </head>
 <body>
 
-<nav>
+<nav aria-label="Primary">
   <a href="index.html" class="nav-logo">
     <img src="images/logo.svg?v=20261208" alt="" width="34" height="34">
     <div class="nav-logo-text">
@@ -116,24 +116,14 @@
       <span>Wholesale Taro Products</span>
     </div>
   </a>
-  <ul class="nav-links">
+  <button class="nav-hamburger" type="button" aria-controls="primary-nav-links" aria-expanded="false" aria-label="Open menu"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+  <ul class="nav-links" id="primary-nav-links">
     <li><a href="index.html">Home</a></li>
     <li><a href="products.html">Products</a></li>
-    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="about.html" class="active" aria-current="page">About</a></li>
     <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
   </ul>
-  <button class="nav-hamburger" aria-label="Open menu">
-    <span></span><span></span><span></span>
-  </button>
 </nav>
-
-<!-- Mobile nav overlay -->
-<div class="nav-mobile" id="mobileNav">
-  <a href="index.html">Home</a>
-  <a href="products.html">Products</a>
-  <a href="about.html">About</a>
-  <a href="contact.html" class="nav-cta-mobile">Contact Us</a>
-</div>
 
 <header class="page-header">
   <div class="page-header-inner">
@@ -336,6 +326,6 @@
   </div>
 </footer>
 
-<script src="scripts.js"></script>
+<script src="scripts.js?v=wholesale-20261208"></script>
 </body>
 </html>

@@ -533,24 +533,16 @@ footer {
   max-width: 560px;
 }
 
-/* Mobile Nav Restored */
-.nav-hamburger {
-  display: none; flex-direction: column; justify-content: center; gap: 5px;
-  background: none; border: none; cursor: pointer; padding: 4px; width: 36px; height: 36px;
-}
-.nav-hamburger span {
-  display: block; height: 2px; background: var(--taro-primary); border-radius: 2px;
-  transition: transform 0.25s ease, opacity 0.2s ease;
-}
-.nav-mobile {
-  display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
-  background: var(--cream); z-index: 99; flex-direction: column; align-items: center; justify-content: center; gap: 2rem;
-}
-.nav-mobile.open { display: flex; }
-.nav-mobile a {
-  font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; color: var(--taro-primary); text-decoration: none;
-}
-.nav-mobile a.nav-cta-mobile {
-  font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 500; background: var(--taro-primary); color: var(--white);
-  padding: 0.75rem 2.5rem; border-radius: 3px;
+
+.nav-hamburger { display:none; align-items:center; justify-content:center; flex-direction:column; flex:0 0 44px; gap:5px; padding:0; width:44px; height:44px; border:1px solid var(--cream2); border-radius:5px; background:var(--cream); cursor:pointer; }
+.nav-hamburger span { display:block; width:20px; height:2px; background:var(--taro-primary); border-radius:2px; }
+.nav-hamburger:focus-visible, .nav-links a:focus-visible { outline:2px solid var(--taro-primary); outline-offset:3px; }
+@media (max-width:900px) {
+  nav { gap:.55rem; }
+  nav .nav-logo-text span { letter-spacing:.11em; }
+  nav.site-nav-ready .nav-hamburger { display:flex; }
+  nav.site-nav-ready .nav-hamburger[aria-expanded="true"] + .nav-links { display:grid; position:absolute; top:100%; left:0; right:0; gap:.25rem; padding:.65rem 1.5rem 1rem; max-height:calc(100vh - 80px); max-height:calc(100dvh - 80px); overflow:auto; background:var(--cream); border-bottom:1px solid var(--cream2); box-shadow:0 10px 18px #0001; }
+  nav.site-nav-ready .nav-links a { display:flex; align-items:center; min-height:44px; padding:.45rem .75rem; }
+  nav.site-nav-ready .nav-links a::after { display:none; }
+  nav.site-nav-ready .nav-links a.active:not(.nav-cta) { font-weight:700; }
 }
